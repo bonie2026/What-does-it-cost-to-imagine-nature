@@ -4,6 +4,7 @@
 
 | | |
 | Field | Details |
+|---|---|
 | **Project type** | Experimental audiovisual film / Critical computational art |
 | **Core subject** | AI-generated imagery, digital materiality, environmental impact, synthetic nature |
 | **Final work** | Three-minute audiovisual film |
