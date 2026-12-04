@@ -2,7 +2,6 @@
 
 ![What does it cost to imagine nature? — installation view](05_Final_Work/What%20does%20it%20cost%20to%20imagine%20nature%20-%20installation%20view.jpg)
 
-| | |
 | Field | Details |
 |---|---|
 | **Project type** | Experimental audiovisual film / Critical computational art |
