@@ -10,8 +10,6 @@
 | **Main tools** | Google Flow, ChatGPT, digital audio recording and video editing tools |
 | **Exhibited** | [HORIZONS — Art, AI & Ecology](https://horizonsartlab.com/exhibition/), Venice, 18–22 November 2026 |
 
-> **So now, what is the real world?**
-
 ---
 
 ## Exhibition
