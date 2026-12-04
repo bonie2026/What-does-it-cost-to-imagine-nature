@@ -1,0 +1,15 @@
+date,phase,activity,tools,input,output,status,notes
+Early November 2026,Phase 01,Initial conceptual exploration,,,,Confirmed (approximate period),Shift from AI imagery as product to the resources behind its production
+8-9 November 2026,Phase 02,Sound-based concept,,Original field recording (planned),,Confirmed,Decision to use an original field recording as the foundation
+9 November 2026,Phase 03,Resource-tracking research,CodeCarbon,,,Researched - not implemented,Cannot measure remote Google GPU energy from a local machine
+9 November 2026,Phase 03,Local JavaScript/API tracking workflow,JavaScript,,,Explored - abandoned,Browser requests do not expose remote energy or water use
+9-10 November 2026,Phase 04,Simplified step-by-step workflow,,,,Confirmed,Separate observations from estimates
+10 November 2026,Phase 05 / Experiment 01,Audio input test,,"ad1.mp3 (10.11 s, stereo, 44.1 kHz)",0 video generations recorded,Confirmed,"Visual directions 'AI Imagined Nature' and 'Abstract Ecology' explored conceptually only"
+November-December 2026 (date to verify),Phase 06,Clip 01 generation,Google Flow,Field recording (conceptual source),~10 s video clip,Confirmed in project history,"Prompt, settings, resolution and number of attempts to be added"
+November-December 2026 (date to verify),Phase 06,Clip 02 generation,Google Flow,Field recording (conceptual source),~10 s video clip,Confirmed in project history,"Prompt, settings, resolution and number of attempts to be added"
+November-December 2026 (date to verify),Phase 06,Clip 03 generation,Google Flow,Field recording (conceptual source),~10 s video clip,Confirmed in project history,"Prompt, settings, resolution and number of attempts to be added"
+November-December 2026 (date to verify),Phase 06,Clip 04 generation,Google Flow,Field recording (conceptual source),~10 s video clip,Confirmed in project history,"Prompt, settings, resolution and number of attempts to be added"
+November-December 2026 (date to verify),Phase 06,Clip 05 generation,Google Flow,Field recording (conceptual source),~10 s video clip,Confirmed in project history,"Prompt, settings, resolution and number of attempts to be added"
+November-December 2026 (date to verify),Phase 06,Clip 06 generation,Google Flow,Field recording (conceptual source),~10 s video clip,Confirmed in project history,"Prompt, settings, resolution and number of attempts to be added"
+November-December 2026 (date to verify),Phase 06-07,Editing of three-minute film,Video editing software (to specify),"60 s field recording, original footage, six AI clips",Three-minute audiovisual film,Confirmed,Editing software and export settings to be added
+18-22 November 2026,Exhibition,HORIZONS exhibition,,,Work exhibited in Venice,Confirmed (HORIZONS website),
