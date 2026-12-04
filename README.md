@@ -44,28 +44,6 @@ The work also introduces a contradiction: while AI can generate convincing image
 
 ---
 
-## Archive Structure
-
-```
-What-does-it-cost-to-imagine-nature/
-├── 01_Background_Research/
-│   ├── Literature_Review.md          digital materiality, artificial nature, AI & resources
-│   └── References.md
-├── 02_Technical_Documentation/
-│   ├── Technical_Explanation.md      production pipeline, Google Flow, resource figures
-│   ├── Experimental_Methodology.md   CodeCarbon, measured vs estimated, limitations
-│   └── Resource_Calculations.csv
-├── 03_Process_Journey/
-│   ├── Process_Journey.md            Phases 01–07 and final film structure
-│   ├── Experiment_Log.csv
-│   └── Screenshots/
-├── 04_Original_Materials/
-│   ├── Audio/
-│   ├── Footage/
-│   └── AI_Generated_Clips/
-└── 05_Final_Work/
-    ├── Final_Film/
-    └── Artist_Statement.md
 ```
 
 | Folder | Contents |
