@@ -44,7 +44,7 @@ The work also introduces a contradiction: while AI can generate convincing image
 
 ---
 
-```
+## Repository Structure
 
 | Folder | Contents |
 |---|---|
